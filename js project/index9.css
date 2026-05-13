@@ -1,0 +1,50 @@
+.main-container{
+    text-align: center;
+    margin: 50px;
+}
+.Div{
+   display: flex; 
+   gap: 15px;
+   border: none;
+   width: 300px;
+   height: 100px;
+   margin: 20px;
+}
+.Recipe{
+    font-size: small;
+}
+.price{
+    margin-left: 10px;
+    color: rgb(237, 174, 16);
+}
+.Name-Price{
+    display: flex;
+    margin-bottom: 0;
+    
+}
+img{
+    border: solid rgb(237, 174, 16);
+    border-radius: 10px;
+    width: 100px;
+    height: 100px;
+}
+hr{
+    margin-top: 0;
+    padding: 0;
+    color: rgb(237, 174, 16);
+    margin-right: 15px;
+}
+.menu{
+    display:grid;
+    grid-template-columns:repeat(3,1fr) ;
+    margin: 20px;
+}
+button{
+    margin-right: 20px;
+    color:rgb(237, 174, 16) ;
+    border-radius: 5px;
+    border-color:rgb(237, 174, 16)  ;
+    background-color: whitesmoke;
+    width: 100px;
+    height: 20px;
+}

@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #964cba;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    text-align: center;
+
+}
+.colorGenerator{
+    background-color: black;
+    color: white;
+padding: 1px 10px;
+display: block;
+    margin: 5px;
+    border-radius: 15px;
+    border-color: none;
+}
+.BTN{
+    color: white;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}

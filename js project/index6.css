@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+}
+body{
+    height: 100vh;
+    background-color: rgb(208, 226, 226)
+}
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    display: flex;
+    margin: 20px;
+    height: 50px;
+   
+}
+nav li:first-child{
+    margin-right: auto;
+}
+nav ul li{
+    list-style: none;
+}
+
+nav ul{
+     width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 100px;
+}
+
+.bar{
+    background-color: rgb(250, 251, 251);
+    border: 10px 10px 11px;
+    padding: 5px;
+    border-radius: 50px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 6px 6px 10px black;
+    position: relative;
+    width:50px;
+    transition: 3s;
+}
+.input{
+    background: transparent;
+     border: none;
+     padding: 10px;
+     outline: none;
+    position: absolute;
+    transition: 1s;
+    width: 0;
+    visibility: hidden;
+    }
+.mic-icon{
+right: 10px;
+ position: absolute;  
+ padding: 5px; 
+ transition: .5s;
+ width: 0;
+visibility: hidden;
+}
+.searchBTN{
+    left: 20px;
+    position: absolute;
+    cursor: pointer;
+    
+}
+.active.bar{
+    width: 250px;
+    transition: 3s;
+}
+.active.input{
+   width: 50%;
+    transition: 3s;
+    visibility: visible;
+    }
+.active.mic-icon{
+    width: 10px;
+transition: 2s;
+visibility: visible;
+}
+.sideBar{
+    flex-direction: column;
+    z-index:999;
+    position: fixed;
+    backdrop-filter: blur(10px);
+    height: 100%;
+    width: 25%;
+    background-color: rgba(246, 247, 247, 0.206);
+    top: 0;
+    right: 0;
+    display: none;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.sideBar li{
+    list-style: none;
+    margin-bottom: 60px;
+   
+}
+.BTN{
+  margin-top: 30px;  
+color: red;
+cursor: pointer;
+}
+.icon{
+    display: none;
+    cursor: pointer;
+}
+.logo{
+    flex-wrap: none;
+    display: block;
+}
+@media(max-width:800px){
+    .hideOnMobile{
+        display: none;
+    }
+    .icon{
+        display: block;
+    }
+    
+}
+@media(max-width:450px){
+    .sideBar{
+        width: 100%;
+    }
+}
